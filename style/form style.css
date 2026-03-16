@@ -1,0 +1,279 @@
+@import url(https://fonts.googleapis.com/css?family=Oswald:200,300,regular,500,600,700);
+@import url(https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@import url(https://fonts.googleapis.com/css?family=Fira+Sans:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+body {
+  font-family: "Fira Sans", "Oswald", "Roboto", "Montserrat";
+  padding: 100px 0px;
+  overflow-y: hidden;
+  background-color: #1f1e1e;
+}
+
+.form__logo {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 70px;
+}
+
+.form__link img {
+  max-width: 300px;
+}
+
+.form__container {
+  padding: 40px 0px;
+  margin-bottom: 40px;
+  max-width: 450px;
+  font-family: "Poppins";
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(81, 136, 233);
+  box-shadow: 0 2px 8px rgba(0, 50, 158, 0.7);
+  border-radius: 5px;
+}
+
+.form__title {
+  font-family: "Oswald";
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.form__text {
+  font-size: 13px;
+  color: #808080;
+  margin-bottom: 50px;
+}
+.form {
+  width: 380px;
+  margin: 0 auto;
+}
+
+.form__groups {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-label {
+  font-family: "Roboto";
+  font-size: 13px;
+  font-weight: 300;
+  margin-bottom: 5px;
+}
+
+.input {
+  font-family: "Roboto";
+  padding: 10px;
+  border: 1px solid #d3cccc;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.input:hover {
+  border: 1px solid #3a68b8;
+}
+
+.input.active {
+  border: 1px solid #3a68b8;
+}
+
+.form-password {
+  position: relative;
+  align-items: center;
+}
+
+.form-password input {
+  width: 380px;
+}
+
+.button-eye {
+  position: absolute;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  top: 10px;
+  right: 15px;
+  transition: all 0.3s ease 0.3s;
+}
+
+.button-eye img {
+  color: #3a68b8;
+  width: 18px;
+  height: 18px;
+}
+
+.form-button {
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.support__links {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.support__text {
+  color: #808080;
+}
+.support__link {
+  color: #3a68b8;
+}
+
+.support__link:hover {
+  text-decoration: underline;
+}
+
+.form-error {
+  font-family: "Roboto";
+  font-size: 14px;
+  color: #ff0000;
+}
+
+@media (max-width: 1760px) {
+  body {
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 30px 0px;
+  }
+
+  .form__container {
+    padding: 40px 0px;
+  }
+
+  .form__logo {
+    margin-top: 50px;
+    margin-bottom: 30px;
+  }
+
+  .form__link img {
+    max-width: 200px;
+  }
+
+  .form__container {
+    padding: 35px 0px;
+    max-width: 350px;
+  }
+
+  .form__title {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+  .form__text {
+    font-size: 12px;
+    margin-bottom: 40px;
+  }
+  .form {
+    width: 300px;
+  }
+
+  .form__groups {
+    margin-bottom: 30px;
+  }
+
+  .input {
+    padding: 8px 10px;
+  }
+
+  .form-password input {
+    width: 300px;
+  }
+
+  .button-eye {
+    top: 8px;
+    right: 15px;
+    transition: all 0.3s ease 0.3s;
+  }
+
+  .form-button {
+    width: 300px;
+  }
+}
+
+@media (max-width: 400px) {
+  .form__logo {
+    margin-top: 110px;
+    margin-bottom: 20px;
+  }
+
+  body {
+    padding: 20px 0px;
+  }
+
+  .form__container {
+    padding: 30px 0px;
+    max-width: 320px;
+    margin-bottom: 30px;
+  }
+
+  .form__title {
+    font-size: 25px;
+    margin-bottom: 20px;
+  }
+  .form__text {
+    font-size: 11px;
+    margin-bottom: 37px;
+  }
+  .form {
+    width: 270px;
+  }
+
+  .form__groups {
+    margin-bottom: 25px;
+  }
+
+  .form-password input {
+    width: 270px;
+  }
+
+  .form-button {
+    width: 270px;
+    padding: 7px 20px;
+    margin-bottom: 15px;
+  }
+
+  .support__links {
+    gap: 10px;
+  }
+
+  .support__text {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 350px) {
+  .form__container {
+    max-width: 280px;
+  }
+
+  .form__text {
+    font-size: 11px;
+    margin-bottom: 30px;
+  }
+
+  .form {
+    width: 250px;
+  }
+
+  .form-password input {
+    width: 250px;
+  }
+
+  .form-button {
+    width: 250px;
+  }
+}

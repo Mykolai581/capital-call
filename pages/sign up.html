@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="../img/icons/Logo-icon.png" />
+    <link rel="stylesheet" href="../style/reset style.css" />
+    <link rel="stylesheet" href="../style/form style.css" />
+    <title>CAPITAL VoIP</title>
+  </head>
+  <body>
+    <div class="form__logo">
+      <a href="../index.html" class="form__link">
+        <img src="../img/icons/Logo.png" alt="Logo" />
+      </a>
+    </div>
+
+    <div class="form__container">
+      <h1 class="form__title">Зарегистрироваться</h1>
+
+      <form id="signup-form" class="form" method="post">
+        <div class="form__groups">
+          <div class="form__group">
+            <label for="email" class="text-label">Почта</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="input"
+              placeholder="Введите свою электронную почту"
+              required
+            />
+
+            <div class="form-error__email form-error"></div>
+          </div>
+          <div class="form__group">
+            <label for="password" class="text-label">Пароль</label>
+            <div class="form-password">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                class="input"
+                placeholder="Введите пароль"
+                required
+              />
+              <button type="button" class="button-eye">
+                <img
+                  src="../img/icons/close eye.svg"
+                  alt="Close eye"
+                  class="icon-eye"
+                />
+              </button>
+            </div>
+            <div class="form-error__password form-error"></div>
+          </div>
+          <div class="form__group">
+            <label for="password" class="text-label">Подтвердите пароль</label>
+            <div class="form-password">
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                class="input"
+                placeholder="Подтвердите пароль"
+                required
+              />
+              <button type="button" class="button-eye">
+                <img
+                  src="../img/icons/close eye.svg"
+                  alt="Close eye"
+                  class="icon-eye"
+                />
+              </button>
+            </div>
+            <div class="form-error__confirmPassword form-error"></div>
+          </div>
+        </div>
+        <button type="submit" class="form-button button">
+          Зарегистрироваться
+        </button>
+      </form>
+    </div>
+    <script src="../script/script form sign up.js"></script>
+  </body>
+</html>
